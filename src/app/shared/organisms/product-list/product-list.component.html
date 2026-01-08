@@ -1,0 +1,7 @@
+<div class="product-list">
+  <app-product-card
+    *ngFor="let p of products$ | async"
+    [product]="p"
+    (add)="add($event)">
+  </app-product-card>
+</div>

@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "MacBook Pro",
+    "description": "Apple Laptop",
+    "price": 2499,
+    "imageUrl": "assets/images/macbook.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Dell XPS",
+    "description": "Dell Laptop",
+    "price": 1999,
+    "imageUrl": "assets/images/dell-xps.jpg"
+  }
+]
