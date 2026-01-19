@@ -1,0 +1,5 @@
+    <div class="cart-item">
+      <span>{{ item.name }}</span>
+      <span>{{ item.price | currency }}</span>
+      <button (click)="remove.emit(item.id)">✕</button>
+    </div>

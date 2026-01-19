@@ -1,0 +1,14 @@
+<nav class="navbar">
+  <h1>TechBazaar</h1>
+
+  <button class="cart-btn" (click)="toggle()">
+    🛒
+    <span class="badge" *ngIf="totalItems$ | async as total">
+      {{ total }}
+    </span>
+  </button>
+
+  <div class="cart-dropdown" *ngIf="open">
+    <app-cart-summary (close)="closeCart()"></app-cart-summary>
+  </div>
+</nav>

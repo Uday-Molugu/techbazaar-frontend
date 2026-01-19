@@ -1,0 +1,17 @@
+<div class="cart-summary">
+  <h3>Cart</h3>
+
+  <app-cart-item
+    *ngFor="let item of cartItems$ | async"
+    [item]="item">
+  </app-cart-item>
+
+  <hr />
+
+  <div class="total">
+    <strong>Total:</strong>
+    {{ total$ | async | currency }}
+  </div>
+
+  <button class="close-btn" (click)="close.emit()">Close</button>
+</div>
